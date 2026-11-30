@@ -31,10 +31,6 @@ Soy **desarrollador Full Stack .NET** en El Ejido (Almería). Desde 2022 trabajo
 | ⚙️ | [BibliotecaClubLectura](https://github.com/ciriandev/BibliotecaClubLectura) | API REST en **.NET 9 + EF Core 9 + MySQL**: DTOs con validación, migraciones automáticas, Swagger y **Docker Compose** |
 | 📱 | [BibliotecaClubLecturaApp](https://github.com/ciriandev/BibliotecaClubLecturaApp) | App **Flutter** con Material 3: catálogo con portadas de OpenLibrary, socios y **gestión de préstamos** |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/01_inicio.png" width="180" alt="Inicio"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/04_prestamos.png" width="180" alt="Préstamos"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/03_detalle.png" width="180" alt="Detalle del libro"/>
-</p>
-
 ### 🧪 Otros proyectos
 
 | Proyecto | Descripción | Tecnología |
@@ -70,10 +66,6 @@ I'm a **Full Stack .NET developer** based in El Ejido, Spain. Since 2022 I've be
 |---|---|---|
 | ⚙️ | [BibliotecaClubLectura](https://github.com/ciriandev/BibliotecaClubLectura) | REST API with **.NET 9 + EF Core 9 + MySQL**: validated DTOs, automatic migrations, Swagger and **Docker Compose** |
 | 📱 | [BibliotecaClubLecturaApp](https://github.com/ciriandev/BibliotecaClubLecturaApp) | **Flutter** app with Material 3: catalogue with OpenLibrary covers, members and **loan management** |
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/01_inicio.png" width="180" alt="Home"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/04_prestamos.png" width="180" alt="Loans"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/03_detalle.png" width="180" alt="Book detail"/>
-</p>
 
 ### 🧪 Other projects
 
