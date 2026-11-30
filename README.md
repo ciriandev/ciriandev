@@ -34,6 +34,7 @@ Soy **desarrollador Full Stack .NET** en El Ejido (Almería). Desde 2022 trabajo
 |---|---|---|
 | [VotacionLocalApp](https://github.com/ciriandev/VotacionLocalApp) | Votaciones secretas en tiempo real por wifi local, sin internet (en desarrollo) | Flutter · Sockets TCP |
 | [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) | Experimentos web interactivos: juego de tenis, efecto Matrix… | HTML · CSS · JavaScript |
+| [CompartirWIFI](https://github.com/ciriandev/CompartirWIFI) | Genera un código QR para compartir tu wifi sin escribir la contraseña | Python |
 
 ### 🎯 Algo más sobre mí
 - ♟️ Me encantan los **juegos de mesa de estrategia**: buen entrenamiento para resolver problemas.
@@ -66,6 +67,7 @@ I'm a **Full Stack .NET developer** based in El Ejido, Spain. Since 2022 I've be
 |---|---|---|
 | [VotacionLocalApp](https://github.com/ciriandev/VotacionLocalApp) | Real-time secret voting over local Wi-Fi, no internet needed (in progress) | Flutter · TCP sockets |
 | [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) | Interactive web experiments: tennis game, Matrix effect… | HTML · CSS · JavaScript |
+| [CompartirWIFI](https://github.com/ciriandev/CompartirWIFI) | Generates a QR code to share your Wi-Fi without typing the password | Python |
 
 ### 🎯 A bit more about me
 - ♟️ I love **strategy board games**: great training for problem solving.
