@@ -1,86 +1,85 @@
-# CIRIANDEV - Roberto Abalo
+<div align="center">
+  <img src="imagenes/Banner%20Github.png" alt="CirianDev - Roberto Abalo, Fullstack developer" width="100%"/>
 
-<div id="header" align="center">
-   <img src="https://github.com/ciriandev/ciriandev/blob/main/imagenes/Banner Github.png" alt="Logo" width="1024"/>
+  <h3>Desarrollador Full Stack .NET · Full Stack .NET Developer</h3>
+
+  <a href="https://www.linkedin.com/in/roberto-abalo-rodr%C3%ADguez-25a79a3b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:rar1602@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+  <p>🇪🇸 <a href="#es">Español</a> · 🇬🇧 <a href="#en">English</a></p>
 </div>
 
-<p align="center">
-   <img src="https://img.shields.io/badge/STATUS-EN%20DESAROLLO-green">
-   <img src="https://img.shields.io/github/followers/ciriandev?style=social" alt="GitHub Followers">
-   <img src="https://img.shields.io/github/stars/ciriandev?style=social" alt="GitHub Stars">
-</p>
+---
+
+<a id="es"></a>
+## 🇪🇸 Sobre mí
+
+Soy **desarrollador Full Stack .NET** en El Ejido (Almería). Desde 2022 trabajo en **Orizon Software** en un **ERP para el sector agroalimentario** que usan más de **50 empresas** cada día.
+
+- 🔧 Desarrollo **APIs REST con .NET / C#** y aplicaciones de escritorio con **Windows Forms y DevExpress**.
+- 🗄️ Diseño y optimizo bases de datos **SQL Server y MySQL**.
+- 🐳 Me encargo de los **despliegues en producción con Docker**.
+- 🤝 Trabajo cerca del cliente: requisitos, adaptaciones y soporte.
+- 📱 Fuera del trabajo hago proyectos con **Flutter, Kotlin y Python**.
+- 🤖 Me estoy formando en **automatización de procesos con IA (n8n)**.
+
+### ⭐ Proyecto destacado
+
+**[Biblioteca Club de Lectura](https://github.com/ciriandev/BibliotecaClubLectura)**: sistema completo para gestionar la biblioteca de un club de lectura.
+- **Backend:** API REST en .NET 9 + Entity Framework Core + MySQL, con Swagger y Docker Compose.
+- **App móvil:** [Flutter](https://github.com/ciriandev/BibliotecaClubLecturaApp) que consume la API, con portadas de libros desde OpenLibrary.
+
+### 🧪 Otros proyectos
+
+| Proyecto | Descripción | Tecnología |
+|---|---|---|
+| [VotacionLocalApp](https://github.com/ciriandev/VotacionLocalApp) | Votaciones secretas en tiempo real por wifi local, sin internet (en desarrollo) | Flutter · Sockets TCP |
+| [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) | Experimentos web interactivos: juego de tenis, efecto Matrix… | HTML · CSS · JavaScript |
+
+### 🎯 Algo más sobre mí
+- ♟️ Me encantan los **juegos de mesa de estrategia**: buen entrenamiento para resolver problemas.
+- 📷 Soy aficionado a la **fotografía** y la aprovecho en mis diseños.
+- 🎧 Programo casi siempre con **música** de fondo.
 
 ---
 
-### 👋 About Me:
+<a id="en"></a>
+## 🇬🇧 About me
 
-- 🌍 Hi, I’m **@ciriandev**, a passionate developer from **Spain**.
-- 👀 I’m interested in **Kotlin**, **Flutter** with **Dart**, and **Database technologies**.
-- 🌱 I’m currently learning about these technologies and **GitHub workflows**.
-- 💼 Looking to collaborate on **mobile app development**.
-- 📫 Feel free to reach me at: **rar1602@gmail.com**.
+I'm a **Full Stack .NET developer** based in El Ejido, Spain. Since 2022 I've been working at **Orizon Software** on an **ERP for the agri-food sector** used daily by **50+ companies**.
+
+- 🔧 I build **REST APIs with .NET / C#** and desktop applications with **Windows Forms and DevExpress**.
+- 🗄️ I design and optimize **SQL Server and MySQL** databases.
+- 🐳 I handle **production deployments with Docker**.
+- 🤝 I work closely with clients: requirements, customizations and support.
+- 📱 In my own time I build projects with **Flutter, Kotlin and Python**.
+- 🤖 I'm learning **AI-driven process automation (n8n)**.
+
+### ⭐ Featured project
+
+**[Book Club Library](https://github.com/ciriandev/BibliotecaClubLectura)**: a full system to manage a book club's library.
+- **Backend:** REST API with .NET 9 + Entity Framework Core + MySQL, with Swagger and Docker Compose.
+- **Mobile app:** [Flutter](https://github.com/ciriandev/BibliotecaClubLecturaApp) client consuming the API, with book covers from OpenLibrary.
+
+### 🧪 Other projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [VotacionLocalApp](https://github.com/ciriandev/VotacionLocalApp) | Real-time secret voting over local Wi-Fi, no internet needed (in progress) | Flutter · TCP sockets |
+| [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) | Interactive web experiments: tennis game, Matrix effect… | HTML · CSS · JavaScript |
+
+### 🎯 A bit more about me
+- ♟️ I love **strategy board games**: great training for problem solving.
+- 📷 I'm into **photography** and use it in my designs.
+- 🎧 I almost always code with **music** on.
 
 ---
-
-### 🛠️ Languages & Tools:
 
 <div align="center">
-   <h3>Languages:</h3>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/kotlin/kotlin-original.svg" title="Kotlin" alt="Kotlin" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="C#" alt="Csharp" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original-wordmark.svg" title="Dart" alt="Dart" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"> &nbsp;
-   <h3>Tools:</h3>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original-wordmark.svg" title="Arduino" alt="Arduino" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/android/android-original-wordmark.svg" title="Android" alt="Android" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"> &nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40"> &nbsp;
+
+### 🛠️ Stack
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![DevExpress](https://img.shields.io/badge/WinForms%20%2B%20DevExpress-FF7200?style=flat-square) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+
 </div>
-
----
-
-### 🔥 My GitHub Stats:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ciriandev&show_icons=true&theme=radical" alt="Ciriandev's GitHub Stats" width="400">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ciriandev&layout=compact&theme=radical" alt="Top Languages" width="335">
-</p>
-
-<p align="center">
-   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ciriandev&theme=radical" alt="Repos by Language">
-   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ciriandev&theme=radical" alt="Most Used Languages">
-</p>
-
----
-
-### 📈 Contribution Streak:
-
-<p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ciriandev&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" /></a>
-</p>
-
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ciriandev&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
----
-
-### 🤝 Let's Connect:
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/tu-perfil/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:rar1602@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
-### 🎯 Fun Fact:
-
-- ⚡ **Did you know?** I am passionate about **open-source projects** and enjoy working on mobile development challenges.
-- ⚡ In addition to coding, I enjoy playing **strategic board games**, which helps sharpen my problem-solving skills.
-- ⚡ I'm passionate about **photography**, and I integrate it into my designs whenever I get the chance.
-- ⚡ I'm a big fan of music, and I often find myself coding to the sound of relaxing music—it helps me stay focused.
