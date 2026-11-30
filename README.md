@@ -24,9 +24,16 @@ Soy **desarrollador Full Stack .NET** en El Ejido (Almería). Desde 2022 trabajo
 
 ### ⭐ Proyecto destacado
 
-**[Biblioteca Club de Lectura](https://github.com/ciriandev/BibliotecaClubLectura)**: sistema completo para gestionar la biblioteca de un club de lectura.
-- **Backend:** API REST en .NET 9 + Entity Framework Core + MySQL, con Swagger y Docker Compose.
-- **App móvil:** [Flutter](https://github.com/ciriandev/BibliotecaClubLecturaApp) que consume la API, con portadas de libros desde OpenLibrary.
+**Biblioteca Club de Lectura**: sistema completo para gestionar la biblioteca de un club de lectura (libros, socios y préstamos).
+
+| | Repositorio | Qué incluye |
+|---|---|---|
+| ⚙️ | [BibliotecaClubLectura](https://github.com/ciriandev/BibliotecaClubLectura) | API REST en **.NET 9 + EF Core 9 + MySQL**: DTOs con validación, migraciones automáticas, Swagger y **Docker Compose** |
+| 📱 | [BibliotecaClubLecturaApp](https://github.com/ciriandev/BibliotecaClubLecturaApp) | App **Flutter** con Material 3: catálogo con portadas de OpenLibrary, socios y **gestión de préstamos** |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/01_inicio.png" width="180" alt="Inicio"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/04_prestamos.png" width="180" alt="Préstamos"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/03_detalle.png" width="180" alt="Detalle del libro"/>
+</p>
 
 ### 🧪 Otros proyectos
 
@@ -57,9 +64,16 @@ I'm a **Full Stack .NET developer** based in El Ejido, Spain. Since 2022 I've be
 
 ### ⭐ Featured project
 
-**[Book Club Library](https://github.com/ciriandev/BibliotecaClubLectura)**: a full system to manage a book club's library.
-- **Backend:** REST API with .NET 9 + Entity Framework Core + MySQL, with Swagger and Docker Compose.
-- **Mobile app:** [Flutter](https://github.com/ciriandev/BibliotecaClubLecturaApp) client consuming the API, with book covers from OpenLibrary.
+**Book Club Library**: a full system to manage a book club's library (books, members and loans).
+
+| | Repository | What's inside |
+|---|---|---|
+| ⚙️ | [BibliotecaClubLectura](https://github.com/ciriandev/BibliotecaClubLectura) | REST API with **.NET 9 + EF Core 9 + MySQL**: validated DTOs, automatic migrations, Swagger and **Docker Compose** |
+| 📱 | [BibliotecaClubLecturaApp](https://github.com/ciriandev/BibliotecaClubLecturaApp) | **Flutter** app with Material 3: catalogue with OpenLibrary covers, members and **loan management** |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/01_inicio.png" width="180" alt="Home"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/04_prestamos.png" width="180" alt="Loans"/> <img src="https://raw.githubusercontent.com/ciriandev/BibliotecaClubLecturaApp/main/docs/capturas/03_detalle.png" width="180" alt="Book detail"/>
+</p>
 
 ### 🧪 Other projects
 
