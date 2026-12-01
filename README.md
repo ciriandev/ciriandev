@@ -36,7 +36,8 @@ Soy **desarrollador Full Stack .NET** en El Ejido (Almería). Desde 2022 trabajo
 | Proyecto | Descripción | Tecnología |
 |---|---|---|
 | [VotacionLocalApp](https://github.com/ciriandev/VotacionLocalApp) | Votaciones secretas en tiempo real por wifi local, sin internet (en desarrollo) | Flutter · Sockets TCP |
-| [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) | Experimentos web interactivos: juego de tenis, efecto Matrix… | HTML · CSS · JavaScript |
+| [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) · [▶️ demo](https://ciriandev.github.io/Interactive-Web-Experiences/) | Experimentos con Canvas: Pong jugable (teclado, ratón y táctil) y efecto Matrix configurable | HTML · CSS · JavaScript |
+| [WebUFWC](https://github.com/ciriandev/WebUFWC) · [▶️ demo](https://ciriandev.github.io/WebUFWC/) | Web adaptable con carrusel 3D sobre el Campeonato Mundial de Fútbol No Oficial | HTML · CSS · Materialize |
 | [CompartirWIFI](https://github.com/ciriandev/CompartirWIFI) | Genera un código QR para compartir tu wifi sin escribir la contraseña | Python |
 
 ### 🎯 Algo más sobre mí
@@ -72,7 +73,8 @@ I'm a **Full Stack .NET developer** based in El Ejido, Spain. Since 2022 I've be
 | Project | Description | Tech |
 |---|---|---|
 | [VotacionLocalApp](https://github.com/ciriandev/VotacionLocalApp) | Real-time secret voting over local Wi-Fi, no internet needed (in progress) | Flutter · TCP sockets |
-| [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) | Interactive web experiments: tennis game, Matrix effect… | HTML · CSS · JavaScript |
+| [Interactive-Web-Experiences](https://github.com/ciriandev/Interactive-Web-Experiences) · [▶️ demo](https://ciriandev.github.io/Interactive-Web-Experiences/) | Canvas experiments: playable Pong (keyboard, mouse and touch) and a configurable Matrix effect | HTML · CSS · JavaScript |
+| [WebUFWC](https://github.com/ciriandev/WebUFWC) · [▶️ demo](https://ciriandev.github.io/WebUFWC/) | Responsive site with a 3D carousel about the Unofficial Football World Championship | HTML · CSS · Materialize |
 | [CompartirWIFI](https://github.com/ciriandev/CompartirWIFI) | Generates a QR code to share your Wi-Fi without typing the password | Python |
 
 ### 🎯 A bit more about me
